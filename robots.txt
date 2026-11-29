@@ -24,6 +24,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -39,6 +40,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: WhatsApp
@@ -54,6 +56,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: Twitterbot
@@ -69,6 +72,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -84,6 +88,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -99,6 +104,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: TelegramBot
@@ -114,6 +120,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: Discordbot
@@ -128,6 +135,7 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -142,4 +150,5 @@ Allow: /massmoebel-koeln/
 Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
+Allow: /torben-ruttloff/bericht/
 Disallow: /
