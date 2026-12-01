@@ -25,6 +25,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -41,6 +42,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -57,6 +59,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -73,6 +76,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -89,6 +93,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -105,6 +110,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -121,6 +127,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -136,6 +143,7 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -151,4 +159,5 @@ Allow: /koester-fotografie/
 Allow: /check-up/
 Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
+Allow: /besser-schlaefer-potential-analysis/
 Disallow: /
