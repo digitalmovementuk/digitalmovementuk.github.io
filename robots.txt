@@ -27,6 +27,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -45,6 +46,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -63,6 +65,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -81,6 +84,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -99,6 +103,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -117,6 +122,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -135,6 +141,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -152,6 +159,7 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -169,4 +177,5 @@ Allow: /johannes-rommel-haustechnik/
 Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
+Allow: /massmoebel-koeln-potential-analysis/
 Disallow: /
