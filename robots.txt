@@ -32,6 +32,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -55,6 +56,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -78,6 +80,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -101,6 +104,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -124,6 +128,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -147,6 +152,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -170,6 +176,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -192,6 +199,7 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -214,4 +222,5 @@ Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
+Allow: /kieferorthopaedie-koeln-potential-analysis/
 Disallow: /
