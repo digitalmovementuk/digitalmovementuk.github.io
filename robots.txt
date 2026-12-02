@@ -28,6 +28,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -47,6 +48,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -66,6 +68,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -85,6 +88,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -104,6 +108,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -123,6 +128,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -142,6 +148,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -160,6 +167,7 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -178,4 +186,5 @@ Allow: /torben-ruttloff/bericht/
 Allow: /besser-schlaefer-potential-analysis/
 Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
+Allow: /trocknungstechnik-brauer-potential-analysis/
 Disallow: /
