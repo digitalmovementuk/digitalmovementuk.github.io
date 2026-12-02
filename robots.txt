@@ -30,6 +30,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -51,6 +52,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -72,6 +74,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -93,6 +96,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -114,6 +118,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -135,6 +140,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -156,6 +162,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -176,6 +183,7 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -196,4 +204,5 @@ Allow: /besser-schlaefer-offer/
 Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
+Allow: /christoph-bollig-potential-analysis/
 Disallow: /
