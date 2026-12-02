@@ -31,6 +31,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -53,6 +54,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -75,6 +77,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -97,6 +100,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -119,6 +123,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -141,6 +146,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -163,6 +169,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -184,6 +191,7 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -205,4 +213,5 @@ Allow: /massmoebel-koeln-potential-analysis/
 Allow: /trocknungstechnik-brauer-potential-analysis/
 Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
+Allow: /priobau-potential-analysis/
 Disallow: /
