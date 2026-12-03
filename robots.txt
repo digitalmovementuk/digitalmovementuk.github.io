@@ -33,6 +33,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /cex-ki-beratung/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -81,6 +82,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /cex-ki-beratung/
 Disallow: /
 
 User-agent: Twitterbot
