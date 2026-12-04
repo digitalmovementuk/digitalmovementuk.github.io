@@ -34,6 +34,7 @@ Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /cex-ki-beratung/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -58,6 +59,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: WhatsApp
@@ -83,6 +85,7 @@ Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /cex-ki-beratung/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: Twitterbot
@@ -107,6 +110,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -131,6 +135,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -155,6 +160,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: TelegramBot
@@ -179,6 +185,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: Discordbot
@@ -202,6 +209,7 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /bartels-und-bartels/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -225,4 +233,5 @@ Allow: /check-up-potential-analysis/
 Allow: /christoph-bollig-potential-analysis/
 Allow: /priobau-potential-analysis/
 Allow: /kieferorthopaedie-koeln-potential-analysis/
+Allow: /bartels-und-bartels/
 Disallow: /
