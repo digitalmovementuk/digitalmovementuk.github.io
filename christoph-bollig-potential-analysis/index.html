@@ -462,6 +462,10 @@ pruefen()}})();</script><script data-lead-video>// Player- und Seiten-Messung f√
 // Ger√§t = Zufalls-ID im localStorage, Besuch = Zufalls-ID je Sitzung. Keine Cookies, keine IP, kein Fingerprint.
 (function () {
   var ZIEL = 'https://lead-video-messung.digitalmovement.workers.dev';
+  // Bildschirmaufnahme eines neuen Videos (?aufnahme=1): Player ausblenden, nichts messen
+  if (/[?&]aufnahme=1\b/.test(location.search)) {
+    var st = document.createElement('style'); st.textContent = '.pv{display:none!important}'; document.head.appendChild(st); return;
+  }
   var seite = location.pathname.replace(/\/+$/, '') || '/';
   function id(speicher, k) {
     try { var v = speicher.getItem(k); if (!v) { v = Math.random().toString(36).slice(2, 12); speicher.setItem(k, v); } return v; }
