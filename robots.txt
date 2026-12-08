@@ -40,6 +40,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -70,6 +71,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -101,6 +103,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -131,6 +134,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -161,6 +165,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -191,6 +196,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -221,6 +227,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -250,6 +257,7 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -279,4 +287,5 @@ Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
+Allow: /fliesenkasperek-potential-analysis/
 Disallow: /
