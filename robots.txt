@@ -37,6 +37,7 @@ Allow: /cex-ki-beratung/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -64,6 +65,7 @@ Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -92,6 +94,7 @@ Allow: /cex-ki-beratung/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -119,6 +122,7 @@ Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -146,6 +150,7 @@ Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -173,6 +178,7 @@ Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -200,6 +206,7 @@ Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -226,6 +233,7 @@ Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -252,4 +260,5 @@ Allow: /kieferorthopaedie-koeln-potential-analysis/
 Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
+Allow: /architektur-froebel-potential-analysis/
 Disallow: /
