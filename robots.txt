@@ -38,6 +38,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -66,6 +67,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -95,6 +97,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -123,6 +126,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -151,6 +155,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -179,6 +184,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -207,6 +213,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -234,6 +241,7 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -261,4 +269,5 @@ Allow: /bartels-und-bartels/
 Allow: /massmoebel-koeln-potential-analysis-test-video/
 Allow: /lenasfotoglueck-potential-analysis/
 Allow: /architektur-froebel-potential-analysis/
+Allow: /sillage-potential-analysis/
 Disallow: /
