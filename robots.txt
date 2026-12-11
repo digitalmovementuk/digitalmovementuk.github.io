@@ -41,6 +41,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -72,6 +73,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -104,6 +106,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -135,6 +138,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -166,6 +170,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -197,6 +202,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -228,6 +234,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -258,6 +265,7 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -288,4 +296,5 @@ Allow: /architektur-froebel-potential-analysis/
 Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
+Allow: /seffen-immo-potential-analysis/
 Disallow: /
