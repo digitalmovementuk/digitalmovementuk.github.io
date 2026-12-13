@@ -42,6 +42,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -74,6 +75,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -107,6 +109,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -139,6 +142,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -171,6 +175,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -203,6 +208,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -235,6 +241,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -266,6 +273,7 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -297,4 +305,5 @@ Allow: /sillage-potential-analysis/
 Allow: /kanzlei-pfalz-potential-analysis/
 Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
+Allow: /elektrosalim-potential-analysis/
 Disallow: /
