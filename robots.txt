@@ -46,6 +46,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -82,6 +83,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -119,6 +121,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -155,6 +158,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -191,6 +195,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -227,6 +232,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -263,6 +269,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -298,6 +305,7 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -333,4 +341,5 @@ Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
+Allow: /kletterkoenig-potential-analysis/
 Disallow: /
