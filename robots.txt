@@ -45,6 +45,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -80,6 +81,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -116,6 +118,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -151,6 +154,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -186,6 +190,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -221,6 +226,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -256,6 +262,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -290,6 +297,7 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -324,4 +332,5 @@ Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
+Allow: /ral-geruestbau-potential-analysis/
 Disallow: /
