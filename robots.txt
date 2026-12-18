@@ -47,6 +47,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -84,6 +85,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -122,6 +124,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -159,6 +162,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -196,6 +200,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -233,6 +238,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -270,6 +276,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -306,6 +313,7 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -342,4 +350,5 @@ Allow: /emotionalpur-potential-analysis/
 Allow: /veobau-potential-analysis/
 Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
+Allow: /akademiezielwaerts-potential-analysis/
 Disallow: /
