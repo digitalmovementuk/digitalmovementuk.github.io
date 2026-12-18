@@ -44,6 +44,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -78,6 +79,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -113,6 +115,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -147,6 +150,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -181,6 +185,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -215,6 +220,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -249,6 +255,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -282,6 +289,7 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -315,4 +323,5 @@ Allow: /fliesenkasperek-potential-analysis/
 Allow: /seffen-immo-potential-analysis/
 Allow: /elektrosalim-potential-analysis/
 Allow: /emotionalpur-potential-analysis/
+Allow: /veobau-potential-analysis/
 Disallow: /
