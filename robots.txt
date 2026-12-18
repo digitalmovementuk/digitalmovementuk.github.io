@@ -49,6 +49,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -88,6 +89,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -128,6 +130,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -167,6 +170,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -206,6 +210,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -245,6 +250,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -284,6 +290,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -322,6 +329,7 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -360,4 +368,5 @@ Allow: /ral-geruestbau-potential-analysis/
 Allow: /kletterkoenig-potential-analysis/
 Allow: /akademiezielwaerts-potential-analysis/
 Allow: /ornot-weddings-potential-analysis/
+Allow: /august-kahl-potential-analysis/
 Disallow: /
