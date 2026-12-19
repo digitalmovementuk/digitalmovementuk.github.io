@@ -52,6 +52,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -94,6 +95,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: WhatsApp
@@ -137,6 +139,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: Twitterbot
@@ -179,6 +182,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -221,6 +225,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -263,6 +268,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: TelegramBot
@@ -305,6 +311,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: Discordbot
@@ -346,6 +353,7 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -387,4 +395,5 @@ Allow: /ornot-weddings-potential-analysis/
 Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
+Allow: /diekuechedirekt-potential-analysis/
 Disallow: /
