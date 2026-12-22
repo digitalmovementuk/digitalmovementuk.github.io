@@ -53,6 +53,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: facebookcatalog
@@ -96,6 +97,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: WhatsApp
@@ -140,6 +142,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: Twitterbot
@@ -183,6 +186,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: LinkedInBot
@@ -226,6 +230,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: Slackbot-LinkExpanding
@@ -269,6 +274,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: TelegramBot
@@ -312,6 +318,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: Discordbot
@@ -354,6 +361,7 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
 
 User-agent: SkypeUriPreview
@@ -396,4 +404,5 @@ Allow: /august-kahl-potential-analysis/
 Allow: /gartenfit-com-potential-analysis/
 Allow: /beator-de-potential-analysis/
 Allow: /diekuechedirekt-potential-analysis/
+Allow: /kletterkoenig/
 Disallow: /
